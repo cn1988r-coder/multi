@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider: expõe só a pasta de updates do cache (o APK baixado
+     pelo atualizador interno) pro instalador do sistema. -->
+<paths>
+    <cache-path name="updates" path="updates/" />
+</paths>
