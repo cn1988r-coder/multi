@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B1220</color>
+    <color name="bg_panel">#111B2E</color>
+    <color name="bg_card">#16233C</color>
+    <color name="teal">#00BFA6</color>
+    <color name="on_teal">#04302A</color>
+    <color name="on_teal_dim">#0B4A3E</color>
+    <color name="teal_dark">#00897B</color>
+    <color name="teal_sidebar">#00A88F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_dim">#78909C</color>
+    <color name="focus_ring">#FFFFFF</color>
+    <color name="live_red">#E53935</color>
+    <color name="chip_bg">#37474F</color>
+    <color name="overlay_bg">#CC0B1220</color>
+    <color name="divider">#263238</color>
+</resources>
