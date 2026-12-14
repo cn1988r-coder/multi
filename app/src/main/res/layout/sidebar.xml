@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sidebar_root"
+    android:layout_width="84dp"
+    android:layout_height="match_parent"
+    android:background="@color/teal_sidebar"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingTop="30dp"
+    android:paddingBottom="30dp">
+
+    <ImageButton
+        android:id="@+id/sb_home"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_sidebar_item"
+        android:contentDescription="Início"
+        android:focusable="true"
+        android:padding="15dp"
+        android:src="@drawable/ic_home" />
+
+    <ImageButton
+        android:id="@+id/sb_tv"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_sidebar_item"
+        android:contentDescription="TV ao vivo"
+        android:focusable="true"
+        android:padding="15dp"
+        android:src="@drawable/ic_tv" />
+
+    <ImageButton
+        android:id="@+id/sb_movies"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_sidebar_item"
+        android:contentDescription="Filmes"
+        android:focusable="true"
+        android:padding="15dp"
+        android:src="@drawable/ic_film" />
+
+    <ImageButton
+        android:id="@+id/sb_series"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_sidebar_item"
+        android:contentDescription="Séries"
+        android:focusable="true"
+        android:padding="15dp"
+        android:src="@drawable/ic_series" />
+
+    <ImageButton
+        android:id="@+id/sb_history"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_sidebar_item"
+        android:contentDescription="Histórico"
+        android:focusable="true"
+        android:padding="15dp"
+        android:src="@drawable/ic_clock" />
+
+    <ImageButton
+        android:id="@+id/sb_settings"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:background="@drawable/bg_sidebar_item"
+        android:contentDescription="Ajustes"
+        android:focusable="true"
+        android:padding="15dp"
+        android:src="@drawable/ic_sliders" />
+</LinearLayout>

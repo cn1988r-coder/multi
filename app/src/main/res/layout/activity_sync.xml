@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tela de sincronização inicial do catálogo (única tela nova da 1.1).
+     Some sozinha quando a sync termina; o motor continua em segundo plano
+     se o usuário escolher entrar mesmo assim. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="48dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Preparando seu catálogo"
+        android:textColor="@color/text_primary"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="560dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="Baixando canais, filmes e séries uma única vez. Depois disso tudo abre na hora, direto do aparelho — sem esperar o servidor."
+        android:textColor="@color/text_dim"
+        android:textSize="16sp" />
+
+    <ProgressBar
+        android:id="@+id/pb_sync"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="560dp"
+        android:layout_height="10dp"
+        android:layout_marginTop="36dp"
+        android:max="1000"
+        android:progress="0"
+        android:progressDrawable="@drawable/bg_progress" />
+
+    <TextView
+        android:id="@+id/tv_sync_detail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Conectando ao servidor…"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tv_sync_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text=""
+        android:textColor="@color/text_dim"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_sync_retry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_button"
+            android:focusable="true"
+            android:paddingLeft="28dp"
+            android:paddingRight="28dp"
+            android:text="Tentar de novo"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btn_sync_skip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:background="@drawable/bg_button"
+            android:focusable="true"
+            android:paddingLeft="28dp"
+            android:paddingRight="28dp"
+            android:text="Entrar mesmo assim"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+    </LinearLayout>
+</LinearLayout>
