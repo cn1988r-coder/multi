@@ -8,3 +8,14 @@ Aplicativo de TV (Android TV) — canais ao vivo, filmes e séries, com login po
 - Feito para funcionar em aparelhos fracos (sticks de 32 bits)
 
 Parte da família Venom.
+
+
+---
+
+## Direitos do código
+
+Este é um **código aberto para leitura, mas NÃO é código livre (software livre)**.
+
+O código pode ser lido aqui, mas **não pode ser copiado, modificado nem redistribuído** sem autorização do autor. Todos os direitos reservados.
+
+O aplicativo CS+ é de propriedade do seu autor — só ele publica as atualizações oficiais.
